@@ -8,3 +8,6 @@ Asennuskerran (instance) nimi: `SQLExpress`
 Tietokantapalvelimen komponentit käyttävät oletuspalvelutilejä (service account).
 
 Aakkostusasetus on `Finnish_Swedish_CI_AS`
+
+SQL Server Administrator tunnus `sa` aktivoitu, salasana muistiinpanoissa.
+
