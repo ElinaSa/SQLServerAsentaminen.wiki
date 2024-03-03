@@ -5,4 +5,6 @@ Asennushakemisto: `C:\Program Files\Microsoft SQL Server\`
 
 Asennuskerran (instance) nimi: `SQLExpress`
 
-Tietokantapalvelimen komponentit käyttävät oletuspalvelutilejä (service account)
+Tietokantapalvelimen komponentit käyttävät oletuspalvelutilejä (service account).
+
+Aakkostusasetus on `Finnish_Swedish_CI_AS`
